@@ -1,0 +1,12 @@
+Id: fexofenadine_SteamFavouritesImporter
+Name: Steam Favourites Importer
+Author: fexofenadine
+Version: 0.1.0
+Module: SteamFavouritesImporter.dll
+Type: GenericPlugin
+Icon: icon.png
+Links:
+  - Name: GitHub
+    Url: https://github.com/fexofenadine/steam-favourites-importer
+  - Name: Issue Tracker
+    Url: https://github.com/fexofenadine/steam-favourites-importer/issues

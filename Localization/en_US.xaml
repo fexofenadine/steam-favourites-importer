@@ -1,0 +1,25 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+    <sys:String x:Key="LOC_fexofenadine_SteamFavouritesImporter_Menu_SectionName">Steam Favourites Importer</sys:String>
+    <sys:String x:Key="LOC_fexofenadine_SteamFavouritesImporter_Menu_ImportForAllGames">Import Steam favourites</sys:String>
+    <sys:String x:Key="LOC_fexofenadine_SteamFavouritesImporter_Menu_ImportForSelectedGames">Import Steam favourites for selected games</sys:String>
+
+    <sys:String x:Key="LOC_fexofenadine_SteamFavouritesImporter_Preview">These {0} games are favourites on Steam and will be marked as favourites in Playnite. Existing Playnite favourites are never removed.</sys:String>
+    <sys:String x:Key="LOC_fexofenadine_SteamFavouritesImporter_Preview_AndMore">  …and {0} more (all are listed in the Playnite log)</sys:String>
+
+    <sys:String x:Key="LOC_fexofenadine_SteamFavouritesImporter_Result_Favourited">Marked {0} games as favourites.</sys:String>
+    <sys:String x:Key="LOC_fexofenadine_SteamFavouritesImporter_Result_NoChanges">No changes needed.</sys:String>
+    <sys:String x:Key="LOC_fexofenadine_SteamFavouritesImporter_Result_AlreadyFavourite">{0} were already favourites.</sys:String>
+    <sys:String x:Key="LOC_fexofenadine_SteamFavouritesImporter_Result_NotInLibrary">{0} Steam favourites aren't in your Playnite library.</sys:String>
+
+    <sys:String x:Key="LOC_fexofenadine_SteamFavouritesImporter_Error_NoSteamLibrary">Couldn't import: Playnite's Steam library plugin isn't installed or enabled.</sys:String>
+    <sys:String x:Key="LOC_fexofenadine_SteamFavouritesImporter_Error_NoLinkedAccount">Couldn't import: no Steam account is connected in the Steam library plugin's settings. Nothing was changed.</sys:String>
+    <sys:String x:Key="LOC_fexofenadine_SteamFavouritesImporter_Error_FavouritesNotFound">Couldn't find the Favourites collection for your connected Steam account. Steam may not be installed on this PC for that account, or its data format may have changed. Nothing was changed. See the Playnite log for details.</sys:String>
+    <sys:String x:Key="LOC_fexofenadine_SteamFavouritesImporter_Error_Generic">An error occurred while importing Steam favourites. Nothing was changed. See the Playnite log for details.</sys:String>
+
+    <sys:String x:Key="LOC_fexofenadine_SteamFavouritesImporter_Settings_ImportOnLibraryUpdate">Import Steam favourites after each library update</sys:String>
+    <sys:String x:Key="LOC_fexofenadine_SteamFavouritesImporter_Settings_ImportOnLibraryUpdate_Tooltip">Only adds favourites. Games you've favourited in Playnite are never un-favourited.</sys:String>
+
+    <sys:String x:Key="LOC_fexofenadine_SteamFavouritesImporter_Notification_Prefix">Steam Favourites Importer:</sys:String>
+</ResourceDictionary>

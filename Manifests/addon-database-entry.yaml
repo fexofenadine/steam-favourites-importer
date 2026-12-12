@@ -1,0 +1,18 @@
+# Draft entry for https://github.com/JosefNemec/PlayniteAddonDatabase (addons/ folder).
+# Submissions are on hold as of 2026-12; submit when the new portal opens.
+AddonId: fexofenadine_SteamFavouritesImporter
+Type: Generic
+Name: Steam Favourites Importer
+Author: fexofenadine
+ShortDescription: Marks your Steam favourites as favourites in Playnite. Only adds, never removes.
+Description: |
+  Reads the Favourites collection of the Steam account connected in Playnite's Steam library
+  plugin and marks the matching Steam games as favourites in Playnite. Existing Playnite
+  favourites are never removed, and categories are not touched. Based on Yalgrin's
+  Steam Collection Importer.
+Tags: [steam, favorites, favourites, import]
+SourceUrl: https://github.com/fexofenadine/steam-favourites-importer
+InstallerManifestUrl: https://raw.githubusercontent.com/fexofenadine/steam-favourites-importer/main/Manifests/fexofenadine_SteamFavouritesImporter_Installer.yaml
+IconUrl: https://raw.githubusercontent.com/fexofenadine/steam-favourites-importer/main/icon.png
+Links:
+  GitHub: https://github.com/fexofenadine/steam-favourites-importer
