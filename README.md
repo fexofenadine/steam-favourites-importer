@@ -23,6 +23,17 @@ Steam stores collections locally in
 `<Steam>\userdata\<account id>\config\cloudstorage\cloud-storage-namespace-1.json`.
 The built-in Favourites collection is the entry with key `user-collections.favorite`.
 
+## Maintainer notes
+
+The Playnite add-on database is not accepting submissions yet. A new submission portal is planned
+for Playnite 11, with a Playnite 10 backport. To find out when it opens, watch:
+
+- Playnite releases: <https://github.com/JosefNemec/Playnite/releases.atom>
+- Add-on database commits (the "submissions on hold" notice lives in its README):
+  <https://github.com/JosefNemec/PlayniteAddonDatabase/commits/master.atom>
+
+The draft database entry is in [`Manifests/addon-database-entry.yaml`](Manifests/addon-database-entry.yaml).
+
 ## Credits and licence
 
 Based on [Steam Collection Importer](https://github.com/Yalgrin/playnite-steam-collection-importer-plugin)
